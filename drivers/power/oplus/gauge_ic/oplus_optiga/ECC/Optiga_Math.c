@@ -1365,6 +1365,7 @@ BOOL ECDSA_verify(const signature_t *sig, const uint8_t *hash_data, const eccpoi
 
 }
 
+#if 0
 /********************************************************************
  * Function Name: sha256_compress
  * Description:   Perform sha256 compression function
@@ -1519,4 +1520,5 @@ void sha256(uint8_t *hash_value, const uint8_t *input_data, const uint32_t input
 	sha256_update(input_data, input_length, &ctx);
 	sha256_final(hash_value, &ctx);
 }
+#endif
 #endif
